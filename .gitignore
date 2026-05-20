@@ -1,0 +1,40 @@
+# --- Original Rules ---
+.venv
+classification/Animal/.venv
+classification/Animal/.idea
+classification/Animal/animals
+detection/fasterrcnn_resnet50_VOC12/.idea
+detection/fasterrcnn_resnet50_VOC12/data
+detection/yolov8_Football/.idea
+detection/yolov8_Football/dataset
+
+# --- Python & Deep Learning ---
+# Python cache files
+__pycache__/
+*.pyc
+
+# PyTorch models and weights
+*.pt
+*.pth
+trained_models/
+
+# TensorBoard logs
+tensorboard/
+
+# YOLOv8 specific outputs and generated datasets
+runs/
+output_kaggle/
+yolo8_dataset/
+
+# --- Video and Media files ---
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.jpg
+*.png
+
+# Allow images if they are specifically placed in a folder for the README
+!README_images/
+!README_images/*.jpg
+!README_images/*.png
